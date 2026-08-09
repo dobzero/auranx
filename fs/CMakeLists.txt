@@ -1,0 +1,2 @@
+cmake_minimum_required(VERSION 4.2)
+target_sources(auranx PRIVATE files_utils.cpp home_dirs.cpp home_dirs.h types.h exefs/npdm.cpp exefs/npdm.h osfs/os_directory.cpp osfs/os_directory.h osfs/os_file.cpp osfs/os_file.h sdmc.cpp partition_filesystem.cpp partition_filesystem.h submission_package.cpp submission_package.h encfs/content_archive.cpp encfs/content_archive.h encfs/xts_fs.cpp encfs/xts_fs.h)

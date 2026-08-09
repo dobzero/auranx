@@ -1,0 +1,2 @@
+cmake_minimum_required(VERSION 4.2)
+target_sources(auranx PRIVATE recompiler.cpp recompiler.h ir/ir_types.h types.h backend/compiler.cpp backend/compiler.h frontend/translator.cpp frontend/translator.h block_builder.cpp block_builder.h frontend/instructions.cpp ir/ir_details.cpp backend/registers.cpp backend/registers.h frontend/fetch_ir_from_table.cpp)

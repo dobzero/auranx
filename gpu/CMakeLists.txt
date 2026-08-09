@@ -1,0 +1,2 @@
+cmake_minimum_required(VERSION 4.2)
+target_sources(auranx PRIVATE maxwell_gpu.cpp maxwell_gpu.h engines/engine.h engines/compute/compute.cpp engines/compute/compute.h engines/gpfifo/gpfifo.cpp engines/gpfifo/gpfifo.h engines/third_d/third_d.cpp engines/third_d/third_d.h)
