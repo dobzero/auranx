@@ -4,12 +4,12 @@
 #include "logger.h"
 
 template <typename T>
-std::shared_ptr<T> ShareThis(T * self) {
+static std::shared_ptr<T> ShareThis(T * self) {
     return std::shared_ptr<T>(self, []([[maybe_unused]] T * destroy){});
 }
 
 // TODO
-auto ToFileType(const std::span<Auranx::Loaders::LoaderType> &l_types) {
+static auto ToFileType(const std::span<Auranx::Loaders::LoaderType> &l_types) {
     std::vector<Auranx::Fs::FileType> types;
     for (const auto &loader_type : l_types) {
         if (loader_type==Auranx::Loaders::LoaderType::Nsp)
